@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This register records primary field evidence attached to the GeoCOMPASS RG-003 Field Log and connects physical-world observations to the digital validation loop.
+This register records primary field evidence and supporting geospatial intelligence attached to the GeoCOMPASS RG-003 Field Log. It connects physical-world observations and remote-sensing records to the digital validation loop while preserving provenance and the distinction between observation, evidence, human validation, and authority.
 
 ## Evidence captured 2026-10-06
 
@@ -12,6 +12,16 @@ This register records primary field evidence attached to the GeoCOMPASS RG-003 F
 | [20261006_053705.jpg](../blob/main/20261006_053705.jpg) | Field photograph | Visual site/signage evidence |
 
 These artifacts are contemporaneous field photographs uploaded directly to the RG-003 repository. They are evidence artifacts, not by themselves the complete validation of the site.
+
+## Geospatial intelligence added 2026-12-08
+
+| Artifact | Type | Role in research and validation |
+|---|---|---|
+| [MONKEY-FALLS-SENTINEL-OBSERVATION-2026-12-08.md](GOVERNANCE/CAMPRServ/MONKEY-FALLS-SENTINEL-OBSERVATION-2026-12-08.md) | Remote-sensing observation record | Preserves the 19 Nov 2026 Sentinel-2 optical and 5 Dec 2026 Sentinel-1 radar findings, source provenance, limitations, and follow-up tasks |
+
+The 8 December record is based on a four-page Aureum Earth Observation report supplied to GeoCOMPASS. It describes a predominantly forested landscape in the cloud-free portions of the optical scene, a modest clearing with light-toned structures and an access track, and a possible linear watercourse feature that remains unconfirmed. Approximately 60% of the optical scene was cloud- and shadow-obscured. The radar image covers the area but, at approximately 20 m resolution, does not resolve individual buildings, clearings, or tracks.
+
+This is a dated satellite-derived intelligence record, not ground-truth evidence. It does not establish that the visible clearing is LEAF Camp-0, identify ownership or operator, establish property boundaries, or confirm the possible watercourse. The original source PDF remains in the originating conversation and was not uploaded as a binary repository artifact in this commit.
 
 ## Validation loop
 
@@ -27,8 +37,8 @@ RG-003 therefore tests three distinct dimensions:
 
 ## Current status
 
-The two photographs establish a stronger field-evidence layer for the Monkey Falls / LEAF Camp-0 proof-of-work exercise. Additional photographs may be added as available. Oversized video should remain external to the Git repository and be referenced as supporting media when an appropriate media-storage path is established.
+The repository contains contemporaneous field photographs, an earlier Monkey Falls / LEAF Camp-0 GIS reconciliation record, and a new dated Sentinel observation record. The remote-sensing record strengthens the geospatial intelligence layer but does not substitute for field verification. Additional photographs, GPS observations, imagery analyses, and field records may be added as available. Oversized video should remain external to the Git repository and be referenced as supporting media when an appropriate media-storage path is established.
 
 ## Testing implication
 
-The field-log prototype is now being tested not only as a software artifact, but as a field-to-digital evidence system. Subsequent iterations should test whether additional evidence can be incorporated without corrupting provenance, record identity, or human validation boundaries.
+The field-log prototype is being tested not only as a software artifact, but as a field-to-digital evidence system. Subsequent iterations should test whether additional field and remote-sensing evidence can be incorporated without corrupting provenance, record identity, or human validation boundaries.
